@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<title>Khaing Zar Thwe — Junior Software Developer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ---------------- Nav ---------------- -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <button class="logo" id="logo-btn" aria-label="Scroll to top">
+        <span class="accent-text">&lt;</span>
+        <span>Khaing</span>
+        <span class="accent-text">/&gt;</span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <button class="nav-link" data-target="about"><span class="accent-text">01.</span> About</button>
+        <button class="nav-link" data-target="skills"><span class="accent-text">02.</span> Skills</button>
+        <button class="nav-link" data-target="projects"><span class="accent-text">03.</span> Projects</button>
+        <button class="nav-link" data-target="education"><span class="accent-text">04.</span> Education</button>
+        <button class="nav-link" data-target="contact"><span class="accent-text">05.</span> Contact</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme">
+          <i data-lucide="sun" class="icon-sun"></i>
+          <i data-lucide="moon" class="icon-moon"></i>
+        </button>
+        <button class="icon-btn mobile-only" id="menu-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu" class="icon-menu"></i>
+          <i data-lucide="x" class="icon-close"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="nav-link" data-target="about">About</button>
+      <button class="nav-link" data-target="skills">Skills</button>
+      <button class="nav-link" data-target="projects">Projects</button>
+      <button class="nav-link" data-target="education">Education</button>
+      <button class="nav-link" data-target="contact">Contact</button>
+    </div>
+  </header>
+
+  <!-- ---------------- Hero ---------------- -->
+  <section id="hero" class="hero">
+    <div class="reveal">
+      <p class="eyebrow accent-text">$ whoami</p>
+      <h1 class="hero-name">Khaing Zar Thwe</h1>
+      <p class="hero-role accent2-text">Junior Software Developer</p>
+      <p class="hero-tagline">
+        Passionate software developer eager to build reliable applications and grow in the technology industry.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-target="projects">View my projects</button>
+        <a href="assets/CV Form.pdf" download class="btn btn-outline">
+          <i data-lucide="download"></i> Download CV
+        </a>
+        <button class="btn btn-outline" data-target="contact">Contact me</button>
+      </div>
+    </div>
+
+    <div class="reveal ide-card">
+      <div class="ide-window">
+        <div class="ide-titlebar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-green"></span>
+          <span class="ide-filename">Developer.java</span>
+        </div>
+        <pre class="ide-body"><code id="typed-code"></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- About ---------------- -->
+  <section id="about" class="section">
+    <div class="reveal">
+      <p class="eyebrow accent-text">// about.md</p>
+      <h2 class="section-title">About me</h2>
+    </div>
+    <div class="grid-5">
+      <div class="reveal col-3">
+        <div class="stack">
+          <p class="paragraph">
+            I'm a fresh graduate with an HND in Computing (Software Engineering) from Info Myanmar College, looking for my first role as a junior developer. Java is where I feel most at home, but I like poking around web stacks and databases too.
+          </p>
+          <p class="paragraph">
+            Most of what I know, I picked up by building things that didn't quite work at first — an e-commerce site, a search engine, a directory app and fixing them until they did. That process is basically why I like this field: there's always a next bug, and always a way to find it.
+          </p>
+        </div>
+      </div>
+      <div class="col-2 stack-tight" id="strengths-list">
+        <div class="reveal card-sm">
+          <p class="card-title">Quick learner</p>
+        </div>
+        <div class="reveal card-sm">
+          <p class="card-title">Problem-solving</p>
+        </div>
+        <div class="reveal card-sm">
+          <p class="card-title">Team collaboration</p>
+        </div>
+        <div class="reveal card-sm">
+          <p class="card-title">Willing to learn</p>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- Skills ---------------- -->
+  <section id="skills" class="section section-alt">
+    <div class="section-inner">
+      <div class="reveal">
+        <p class="eyebrow accent-text">$ skills --list</p>
+        <h2 class="section-title">What I work with</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="reveal skill-card">
+          <div class="skill-head"><i data-lucide="code-2" class="accent-text"></i><h3>Programming languages</h3></div>
+          <div class="chips">
+            <span class="chip">Java</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">PHP</span>
+          </div>
+        </div>
+
+        <div class="reveal skill-card">
+          <div class="skill-head"><i data-lucide="globe" class="accent-text"></i><h3>Web development</h3></div>
+          <div class="chips">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="reveal skill-card">
+          <div class="skill-head"><i data-lucide="database" class="accent-text"></i><h3>Database</h3></div>
+          <div class="chips">
+            <span class="chip">SQL</span>
+          </div>
+        </div>
+
+        <div class="reveal skill-card">
+          <div class="skill-head"><i data-lucide="braces" class="accent-text"></i><h3>Programming concepts</h3></div>
+          <div class="chips">
+            <span class="chip">OOP</span>
+            <span class="chip">Data structures &amp; algorithms</span>
+            <span class="chip">Exception handling</span>
+            <span class="chip">Collections</span>
+          </div>
+        </div>
+
+        <div class="reveal skill-card">
+          <div class="skill-head"><i data-lucide="wrench" class="accent-text"></i><h3>Tools</h3></div>
+          <div class="chips">
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">IntelliJ IDEA</span>
+            <span class="chip">Visual Studio Code</span>
+          </div>
+        </div>
+      </div> 
+    </div>
+  </section>
+
+  <!-- ---------------- Projects ---------------- -->
+  <section id="projects" class="section">
+    <div class="reveal">
+      <p class="eyebrow accent-text">// projects</p>
+      <h2 class="section-title">Things I've built</h2>
+    </div>
+
+    <div class="projects-grid">
+      <a href="https://github.com/khaingzarthwe04-code/Sneaker-Ecommerce-Website" target="_blank" rel="noopener noreferrer" class="reveal project-card accent-sky">
+        <div class="project-bar"></div>
+        <div class="project-body">
+          <p class="project-subtitle">E-commerce website</p>
+          <h3 class="project-title">KickCo Sneaker Shop</h3>
+          <p class="project-desc">A full-stack e-commerce site with separate customer and admin dashboards. Customers browse products, manage a cart, and place orders; admins manage products, users, and orders.</p>
+          <div class="chips project-tech">
+            <span class="chip chip-sm">HTML</span>
+            <span class="chip chip-sm">CSS</span>
+            <span class="chip chip-sm">JavaScript</span>
+            <span class="chip chip-sm">PHP</span>
+            <span class="chip chip-sm">MySQL</span>
+          </div>
+          <div class="project-link">View on GitHub <i data-lucide="external-link"></i></div>
+        </div>
+      </a>
+      <a href="https://github.com/khaingzarthwe04-code/Shopping-Mall-Directory" target="_blank" rel="noopener noreferrer" class="reveal project-card accent-amber">
+        <div class="project-bar"></div>
+        <div class="project-body">
+          <p class="project-subtitle">Desktop application</p>
+          <h3 class="project-title">Shopping Mall Directory</h3>
+          <p class="project-desc">A directory system for managing shopping mall information, giving visitors organized, searchable details on stores and their locations.</p>
+          <div class="chips project-tech">
+            <span class="chip chip-sm">Java</span>
+            <span class="chip chip-sm">Database</span>
+          </div>
+          <div class="project-link">View on GitHub <i data-lucide="external-link"></i></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ---------------- Education ---------------- -->
+  <section id="education" class="section section-alt">
+    <div class="section-inner">
+      <div class="reveal">
+        <p class="eyebrow accent-text">// education.log</p>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="reveal edu-card">
+        <div class="edu-head">
+          <div class="edu-icon"><i data-lucide="graduation-cap" class="accent-text"></i></div>
+          <div>
+            <h3 class="edu-degree">Higher National Diploma (HND) in Computing</h3>
+            <p class="edu-meta">Software Engineering &middot; Info Myanmar College</p>
+          </div>
+        </div>
+        <p class="edu-label">skills_gained[]</p>
+        <div class="chips">
+          <span class="chip">Java programming</span>
+          <span class="chip">Object-oriented programming</span>
+          <span class="chip">Database development</span>
+          <span class="chip">Web development</span>
+          <span class="chip">Software engineering concepts</span>
+          <span class="chip">Networking</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- Contact ---------------- -->
+  <section id="contact" class="section">
+    <div class="reveal">
+      <p class="eyebrow accent-text">$ contact --send</p>
+      <h2 class="section-title">Let's talk</h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="reveal col-2 contact-info">
+        <p class="paragraph">
+          I'm actively looking for a junior developer role. Reach out directly or send a message and I'll get back to you.
+        </p>
+        <a href="mailto:khaingzarthwe04@email.com" class="contact-row">
+          <i data-lucide="mail" class="accent-text"></i> khaingzarthwe04@email.com
+        </a>
+        <a href="https://github.com/khaingzarthwe04-code" target="_blank" rel="noopener noreferrer" class="contact-row">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="contact-row">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+      <div class="reveal col-3">
+        <div id="contact-form-wrap">
+          <form id="contact-form" class="contact-form">
+            <input type="text" required placeholder="Your name" id="cf-name" />
+            <input type="email" required placeholder="Your email" id="cf-email" />
+            <textarea required rows="5" placeholder="Your message" id="cf-message"></textarea>
+            <button type="submit" class="btn btn-primary">
+              Send message <i data-lucide="send"></i>
+            </button>
+          </form>
+          <div id="contact-form-sent" class="form-sent hidden">
+            <p class="form-sent-title">Message sent.</p>
+            <p class="form-sent-sub">Thanks for reaching out — I'll reply as soon as I can.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- Footer ---------------- -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© 2026 Khaing Zar Thwe. All rights reserved.</p>
+      <div class="footer-icons">
+        <i data-lucide="terminal" class="faint"></i>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
